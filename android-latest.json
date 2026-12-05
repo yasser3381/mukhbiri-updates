@@ -1,8 +1,8 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29941654,
-  "versionName": "2.0.20",
-  "publishedAt": "2026-12-05T19:39:10.776Z",
+  "versionCode": 29941679,
+  "versionName": "2.0.21",
+  "publishedAt": "2026-12-05T20:04:10.983Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "releaseNotes": "Mukhbiri 2.0.20: improvements and fixes for Android and Windows."
+  "releaseNotes": "Mukhbiri 2.0.21: improvements and fixes for Android and Windows."
 }
