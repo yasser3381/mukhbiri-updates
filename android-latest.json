@@ -1,8 +1,8 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29944699,
+  "versionCode": 29944705,
   "versionName": "2.0.37",
-  "publishedAt": "2026-12-07T22:23:54.927Z",
+  "publishedAt": "2026-12-07T22:30:17.090Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
   "releaseNotes": "ترقيم التقارير بصيغة السنة/الرقم التسلسلي، مثل 2026/052.\\n- تعديل رقم التقرير اليومي قبل الطباعة مع منع التكرار وحفظ التعديل.\\n- عرض تفاصيل تغييرات الإصدار في سجل التحديثات وإشعار Windows.\\n- الحفاظ على أرقام الوثائق القديمة والعدادات المستقلة."
 }
