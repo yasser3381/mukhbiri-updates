@@ -1,8 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29963693,
-  "versionName": "2.0.40",
-  "publishedAt": "2026-12-21T02:58:42.496Z",
+  "versionCode": 29963783,
+  "versionName": "2.0.41",
+  "publishedAt": "2026-12-21T04:28:51.665Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "releaseNotes": "إضافة المزامنة المحلية المباشرة المشفرة بين Android وWindows عبر شبكة Wi-Fi نفسها دون وسيط سحابي.\n- إقران الأجهزة والتحقق من هوية الطرف ومفاتيحه وسلامة رسائل المزامنة.\n- تحسينات توافق وتخزين الأجهزة واختبارات المنصتين."
+  "sha256": "c621a9c310319ac00fc307ed18a645494e1988a342d802b19ab7316aece24648",
+  "releaseNotes": "التحقق من بصمة SHA-256 لملف تحديث Android قبل فتح المثبت.\n- إيقاف التثبيت إذا لم تطابق بصمة الملف البصمة المنشورة.\n- رفض بيانات التحديث التي لا تحمل بصمة صحيحة."
 }
