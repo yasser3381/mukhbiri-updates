@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966231,
-  "versionName": "2.0.62",
-  "publishedAt": "2026-12-22T21:15:58.617Z",
+  "versionCode": 29966273,
+  "versionName": "2.0.63",
+  "publishedAt": "2026-12-22T21:59:14.008Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "05300633f5c4282aac84b316a708fb614553543609dce017c11048e90588fd92",
-  "releaseNotes": "تحديث 2.0.62: اختبار حزمة Windows يتحقق من الصور والملفات المحلية التي تشير إليها ملفات الأنماط عبر url().\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "729fb28325f4c9849415876962ab40d21aaf4c899d02fa0eeb5beda0464f0bd9",
+  "releaseNotes": "تحديث 2.0.63: مراسلة إدارية حرة مع PDF، سجل صادر ووارد، وتحسين جهات الاتصال.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
