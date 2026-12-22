@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29965887,
-  "versionName": "2.0.52",
-  "publishedAt": "2026-12-22T15:32:40.287Z",
+  "versionCode": 29965995,
+  "versionName": "2.0.53",
+  "publishedAt": "2026-12-22T17:21:08.952Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "9d8b860251d613eb2fdd9a9a1dc3108df53b403c7a93f124f82eb9bec13c18c0",
-  "releaseNotes": "التحقق من بصمة SHA-256 لملف تحديث Android قبل فتح المثبت.\n- إيقاف التثبيت إذا لم تطابق بصمة الملف البصمة المنشورة.\n- رفض بيانات التحديث التي لا تحمل بصمة صحيحة."
+  "sha256": "0742040016167c892f57cc9b49705ceb77a39de6f01fed441cc3eed697051005",
+  "releaseNotes": "تحديث 2.0.53: يستمر حفظ الدخول على Android، وأصبح الدخول يبقى محفوظاً على Windows أيضاً.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
