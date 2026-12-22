@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966316,
-  "versionName": "2.0.65",
-  "publishedAt": "2026-12-22T22:42:46.976Z",
+  "versionCode": 29966345,
+  "versionName": "2.0.66",
+  "publishedAt": "2026-12-22T23:11:29.190Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "f45825f58ee9b7fca5f0b10389f18ff522dca70387e4bf16b7adda0991766643",
-  "releaseNotes": "تحديث 2.0.65: إعادة تعبئة listات المراسلات في لقطة البداية.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "daee92f2fc57fd3aae737887b0aa80e2a2ccba78d6548ab4280acac9b592cfbb",
+  "releaseNotes": "تحديث 2.0.66: إصلاح زر استرداد التعارض.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
