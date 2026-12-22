@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966091,
-  "versionName": "2.0.54",
-  "publishedAt": "2026-12-22T18:57:10.822Z",
+  "versionCode": 29966109,
+  "versionName": "2.0.55",
+  "publishedAt": "2026-12-22T19:15:15.355Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "6b3591ba6aa2f5f02bf5d9cc3f47747872cf13e1a5d70ecb958ab352a02b4939",
-  "releaseNotes": "تحديث 2.0.54: نسخة احتياطية مشفّرة بكلمة مرور، ومركز تشخيص داخل التطبيق.\n- استيراد النسخ المشفّرة يفكّها في الذاكرة فقط بعد كلمة المرور.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "62d3e2d09845d543c71fffb209a8374f2041be5000551fba46d6855d3f4be00e",
+  "releaseNotes": "تحديث 2.0.55: دليل أعمال جاهز للطباعة وقائمة تحضير المواد، يُبني من بيانات البرنامج بدون إنترنت.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
