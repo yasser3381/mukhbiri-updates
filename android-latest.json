@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29965995,
-  "versionName": "2.0.53",
-  "publishedAt": "2026-12-22T17:21:08.952Z",
+  "versionCode": 29966091,
+  "versionName": "2.0.54",
+  "publishedAt": "2026-12-22T18:57:10.822Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "0742040016167c892f57cc9b49705ceb77a39de6f01fed441cc3eed697051005",
-  "releaseNotes": "تحديث 2.0.53: يستمر حفظ الدخول على Android، وأصبح الدخول يبقى محفوظاً على Windows أيضاً.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "6b3591ba6aa2f5f02bf5d9cc3f47747872cf13e1a5d70ecb958ab352a02b4939",
+  "releaseNotes": "تحديث 2.0.54: نسخة احتياطية مشفّرة بكلمة مرور، ومركز تشخيص داخل التطبيق.\n- استيراد النسخ المشفّرة يفكّها في الذاكرة فقط بعد كلمة المرور.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
