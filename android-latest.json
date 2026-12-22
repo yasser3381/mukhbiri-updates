@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966131,
-  "versionName": "2.0.56",
-  "publishedAt": "2026-12-22T19:37:01.681Z",
+  "versionCode": 29966147,
+  "versionName": "2.0.57",
+  "publishedAt": "2026-12-22T19:52:06.274Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "6f950bc8cf5e7f3641bda521ee1f95fa0102f5ddba633449c0589d44a3d142ab",
-  "releaseNotes": "تحديث 2.0.56: مطابقة أوضح وأدق للمواد في دليل الأعمال.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "3e3504df0a66daa3965e7843aa10bf9da56cf611747a9121985df7ac0fa740e3",
+  "releaseNotes": "تحديث 2.0.57: مطابقة الجمع والوصف في قائمة تحضير المواد، ورقم الإصدار يظهر في مركز التشخيص.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
