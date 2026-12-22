@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966190,
-  "versionName": "2.0.59",
-  "publishedAt": "2026-12-22T20:35:46.882Z",
+  "versionCode": 29966202,
+  "versionName": "2.0.60",
+  "publishedAt": "2026-12-22T20:47:18.787Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "46ebacbae3438dba72a1021ef61931646f4e9c4ef705995a325331fcf8a79746",
-  "releaseNotes": "تحديث 2.0.59: إصلاح خطأ فتح البرنامج على Windows (ملف ناقص في الحزمة).\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "68e785bb2b215205de59bc22051ce7c1c797423adc4b4c00ceb809794bd78758",
+  "releaseNotes": "تحديث 2.0.60: فحص آلي يمنع نقص ملفات الواجهة في حزمة Windows، وإضافة ملفي التصميم الناقصين.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
