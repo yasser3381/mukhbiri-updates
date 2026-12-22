@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966273,
-  "versionName": "2.0.63",
-  "publishedAt": "2026-12-22T21:59:14.008Z",
+  "versionCode": 29966283,
+  "versionName": "2.0.64",
+  "publishedAt": "2026-12-22T22:09:39.833Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "729fb28325f4c9849415876962ab40d21aaf4c899d02fa0eeb5beda0464f0bd9",
-  "releaseNotes": "تحديث 2.0.63: مراسلة إدارية حرة مع PDF، سجل صادر ووارد، وتحسين جهات الاتصال.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "b0a39fefe3828706e413e647d2efa740a1e6ca9c698bf0de6c2f485a2badd7fe",
+  "releaseNotes": "تحديث 2.0.64: إصلاح wording في بطاقة تسجيل المراسلات الواردة.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
