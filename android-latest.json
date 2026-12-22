@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966168,
-  "versionName": "2.0.58",
-  "publishedAt": "2026-12-22T20:13:29.382Z",
+  "versionCode": 29966190,
+  "versionName": "2.0.59",
+  "publishedAt": "2026-12-22T20:35:46.882Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "6a53408946d597b501673bd1d23d05add6a1538134690fdc6f865f4f60b2b4f0",
-  "releaseNotes": "تحديث 2.0.58: قائمة تحضير المواد تعتمد على الرصيد الفعلي، وتظهر الرصيد مع المادة المتوفرة.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "46ebacbae3438dba72a1021ef61931646f4e9c4ef705995a325331fcf8a79746",
+  "releaseNotes": "تحديث 2.0.59: إصلاح خطأ فتح البرنامج على Windows (ملف ناقص في الحزمة).\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
