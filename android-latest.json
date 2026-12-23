@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29967402,
-  "versionName": "2.0.79",
-  "publishedAt": "2026-12-23T16:48:20.932Z",
+  "versionCode": 29967533,
+  "versionName": "2.0.80",
+  "publishedAt": "2026-12-23T18:57:44.004Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "5a3f55a4cad2932467a89b82acbfa2f7b30cd56b88378e90109dacb9a19680ae",
-  "releaseNotes": "تحديث 2.0.79: لا يُستبدل أي حفظ إذا فشل حفظ نسختي التعارض والتحقق منهما؛ يبقى الاختيار بيد المستخدم.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "db971b155101d160115710875f1186967b13a7a9d9ee9a8458e1399011e40f48",
+  "releaseNotes": "تحديث 2.0.80: المزامنة السحابية مخفية افتراضياً مع مفتاح إيقاف، والنقل بين الأجهزة يدوي بالتصدير والاستيراد، مع تحذير قبل استيراد ملف أقدم من بيانات الجهاز.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
