@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966464,
-  "versionName": "2.0.68",
-  "publishedAt": "2026-12-23T01:08:30.501Z",
+  "versionCode": 29966505,
+  "versionName": "2.0.69",
+  "publishedAt": "2026-12-23T01:51:08.996Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "0d16f8ec2e258e7788fe6cc86391991978ff3f5b286caf29d98c793dcf810443",
-  "releaseNotes": "تحديث 2.0.68: إصلاح زر استرداد التعارض.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "99e6712db35b218c470c8320f0e4e099c37ec11ed62b9b411e3135a81ce1b2f3",
+  "releaseNotes": "تحديث 2.0.69: دعم لوحة المفاتيح وARIA في شريط top-nav.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
