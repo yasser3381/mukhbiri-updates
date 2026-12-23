@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966541,
-  "versionName": "2.0.70",
-  "publishedAt": "2026-12-23T02:26:58.007Z",
+  "versionCode": 29966941,
+  "versionName": "2.0.71",
+  "publishedAt": "2026-12-23T09:07:32.899Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "8fa6c7b25ed50cdfb768f4a0fcaa96599967f0c44eb97e6568c6e603090a0d47",
-  "releaseNotes": "تحديث 2.0.70: تحسينات دورة عمل وثائق العتاد (ربط الأصول، إرجاع جزئي، تصفية وتصدير).\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "15d76479dcc535454ec4cbfa239010d60c332c436019c72cdcbf89b79e6fa24e",
+  "releaseNotes": "تحديث 2.0.71: مزامنة سجل الأصول عند تعديل وثائق العتاد أو حذفها.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
