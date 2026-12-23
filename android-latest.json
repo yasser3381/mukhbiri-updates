@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29967330,
-  "versionName": "2.0.78",
-  "publishedAt": "2026-12-23T15:36:44.481Z",
+  "versionCode": 29967402,
+  "versionName": "2.0.79",
+  "publishedAt": "2026-12-23T16:48:20.932Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "222322d1b0aa14cbd273f79d68ab696be30ce52adf627fd2c4ad7a9c1a74b77c",
-  "releaseNotes": "تحديث 2.0.78: الحفاظ على حالة الإرجاع الجزئي والكمية المُرجعة عند تعديل وثيقة الاستعارة.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "5a3f55a4cad2932467a89b82acbfa2f7b30cd56b88378e90109dacb9a19680ae",
+  "releaseNotes": "تحديث 2.0.79: لا يُستبدل أي حفظ إذا فشل حفظ نسختي التعارض والتحقق منهما؛ يبقى الاختيار بيد المستخدم.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
