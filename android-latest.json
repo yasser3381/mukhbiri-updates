@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966345,
-  "versionName": "2.0.66",
-  "publishedAt": "2026-12-22T23:11:29.190Z",
+  "versionCode": 29966464,
+  "versionName": "2.0.68",
+  "publishedAt": "2026-12-23T01:08:30.501Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "daee92f2fc57fd3aae737887b0aa80e2a2ccba78d6548ab4280acac9b592cfbb",
-  "releaseNotes": "تحديث 2.0.66: إصلاح زر استرداد التعارض.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "0d16f8ec2e258e7788fe6cc86391991978ff3f5b286caf29d98c793dcf810443",
+  "releaseNotes": "تحديث 2.0.68: إصلاح زر استرداد التعارض.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
