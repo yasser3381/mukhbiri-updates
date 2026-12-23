@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29966505,
-  "versionName": "2.0.69",
-  "publishedAt": "2026-12-23T01:51:08.996Z",
+  "versionCode": 29966541,
+  "versionName": "2.0.70",
+  "publishedAt": "2026-12-23T02:26:58.007Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "99e6712db35b218c470c8320f0e4e099c37ec11ed62b9b411e3135a81ce1b2f3",
-  "releaseNotes": "تحديث 2.0.69: دعم لوحة المفاتيح وARIA في شريط top-nav.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "8fa6c7b25ed50cdfb768f4a0fcaa96599967f0c44eb97e6568c6e603090a0d47",
+  "releaseNotes": "تحديث 2.0.70: تحسينات دورة عمل وثائق العتاد (ربط الأصول، إرجاع جزئي، تصفية وتصدير).\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
