@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 29967670,
-  "versionName": "2.0.81",
-  "publishedAt": "2026-12-23T21:16:14.090Z",
+  "versionCode": 29967839,
+  "versionName": "2.0.82",
+  "publishedAt": "2026-12-24T00:04:58.884Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "94dce9df4ffec9fd6e48c25a2072ab804665d04e906d5c5e49531cd1bd38c449",
-  "releaseNotes": "تحديث 2.0.81: بطاقة «المزامنة السحابية» في قسم الحساب فيها مفتاح تشغيل/إيقاف، والمزامنة تبقى متوقفة افتراضياً حتى تختار تشغيلها.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
+  "sha256": "b9ea491500a34f43cfc3d612fef280694f036375a6999e97489de19c68a79955",
+  "releaseNotes": "تحديث 2.0.82: رسالة «تعذّر الحفظ الدائم» تعرض رمز الخطأ الفعلي، وزر «استئناف الحفظ الدائم» في شاشة الاسترداد، ورسالة الاستيراد تذكر سبب فشل الحفظ.\n- التحقق من بصمة SHA-256 لملف التحديث قبل التثبيت باقٍ."
 }
