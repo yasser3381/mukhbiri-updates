@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000003,
+  "versionCode": 30000004,
   "versionName": "2.0.85",
-  "publishedAt": "2026-12-25T03:19:05.074Z",
+  "publishedAt": "2026-12-25T09:01:57.316Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "1ecb36b39d6cd9401ad6deec2fe64e768d5edda313792105e64ffdfbaa5c0829",
+  "sha256": "354f89997ced13ea69e9d72af704a688a271a6c49c831643860edd86c34ec6b4",
   "releaseNotes": "تحديث 2.0.85: إصلاح قائمة المضيفات (عنوان غير مسموح) + مزامنة قائمة الوسائل + تحسينات."
 }
