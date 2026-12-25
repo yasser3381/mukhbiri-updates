@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000010,
-  "versionName": "2.0.91",
-  "publishedAt": "2026-12-25T14:39:01.014Z",
+  "versionCode": 30000011,
+  "versionName": "2.0.92",
+  "publishedAt": "2026-12-25T14:50:36.347Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "44ee412f946f90f87647366196e552f6e1329e474dbe27d0a0234197a6e02e4e",
-  "releaseNotes": "تحديث 2.0.91: اعتماد الأساتذة ورموز التفعيل + تحسينات."
+  "sha256": "f8ded3571a06276d749777b8ccf5bc553e21fd294fedc24a625e69dc2e3b4b62",
+  "releaseNotes": "تحديث 2.0.92: اعتماد الأساتذة ورموز التفعيل + تحسينات."
 }
