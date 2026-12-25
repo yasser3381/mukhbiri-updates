@@ -1,9 +1,9 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000005,
+  "versionCode": 30000006,
   "versionName": "2.0.87",
-  "publishedAt": "2026-12-25T10:21:41.161Z",
+  "publishedAt": "2026-12-25T10:23:43.809Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "53b9340d9177021b05cd92f898c9e15db83158610fcbee1d00ac04f3a025fcbd",
+  "sha256": "522d896f87c4faa711993a681838c73b46b57c9d10125255a700a48653cf1efd",
   "releaseNotes": "تحديث 2.0.87: إصلاح خط الصفوف الفارغة في التقرير اليومي + اعتماد الأساتذة ورموز التفعيل + تحسينات."
 }
