@@ -1,10 +1,10 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000034,
-  "versionName": "2.1.20",
-  "publishedAt": "2026-12-27T19:25:30.593Z",
+  "versionCode": 30000035,
+  "versionName": "2.1.22",
+  "publishedAt": "2026-12-27T19:33:54.017Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "2f6cd96962a4991d4c00d7ae5c73c20d643f07797f9da348405e5b4de4ea9e57",
-  "releaseNotes": "تحديث 2.1.20: أحدث تغييرات المخبري المتميز.",
-  "sourceCommit": "51094179bd757d41903078e891ca841a94d8ea48"
+  "sha256": "2251b7f558681a47215b2b45b406ad7262dac2225ae6dc587e51fb68a2e1470f",
+  "releaseNotes": "تحديث 2.1.22: أحدث تغييرات المخبري المتميز.",
+  "sourceCommit": "d9e382c88a3a814a2d7530614791c5c78883dfac"
 }
