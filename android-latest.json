@@ -1,10 +1,10 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000064,
-  "versionName": "2.1.57",
-  "publishedAt": "2026-12-29T21:35:55.750Z",
+  "versionCode": 30000065,
+  "versionName": "2.1.58",
+  "publishedAt": "2026-12-29T22:06:12.717Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "6062d410ca1c2b6f60e93d78240082fafb2111e458ce55e6825fb1fdb2163a8d",
+  "sha256": "9cb1e599326903d1f09eb636598abf925d4d57cc200f64221131f63ea449efde",
   "releaseNotes": "رابط الموجز تلقائي وحذف الطلبات بعد انتهاء يومها — رابط الموجز (requests-feed) يظهر تلقائياً في خانته (قيمة ثابتة) ولا يُطلب كتابته. — الطلبات الواردة تُحذف تلقائياً بمجرد انتهاء يوم التجربة (تُحفظ كمحذوفة في كل تحديث). — الرمز يُختبر تلقائياً، وتُحدَّث الطلبات تلقائياً عند الاتصال بالإنترنت وعند عودته. — رابط الموجز ورمزه يُحفظان تلقائياً أثناء الكتابة.",
-  "sourceCommit": "f9c9954af46a7e066e44f901c46567bf8edf02df"
+  "sourceCommit": "112e2ae2ac7b29bc41ad256916446bb04473ef0b"
 }
