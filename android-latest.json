@@ -1,10 +1,10 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000085,
-  "versionName": "2.1.89",
-  "publishedAt": "2026-12-30T22:50:41.120Z",
+  "versionCode": 30000086,
+  "versionName": "2.1.91",
+  "publishedAt": "2026-12-30T22:59:26.327Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "e0c6cd9ef9a5889bacf41f7d5029f8885895d589ddda0fe4717a88957e369b5d",
-  "releaseNotes": "تنظيم بطاقة المخزون — حذف حقل رقم الدفعة (Lot) من بطاقة المخزون. — تاريخ الصلاحية والتركيز اختياريان، ويظهران للمحاليل فقط. — التاريخ تلقائي، والكمية تزايد/نقصان، والملاحظة تلقائية (كسر/تلف). — لا تغيير في البيانات ولا في التشفير ولا في كلمة المرور.",
-  "sourceCommit": "23f7b854f9ab75e4c41bdef672564c40718bf3e6"
+  "sha256": "3086ab58fb1759b14706ec89e3e6ee4db7e748671ca4c53ae19f7f94c658d5a7",
+  "releaseNotes": "تحسين سجل حركات المخزون — تصفية/بحث في سجل الحركات (نص، سبب، تاريخ). — تراجع عن آخر حركة. — ملاحظة تلقائية لبقية الأسباب (استهلاك، إتلاف، إرجاع، تسوية). — لا تغيير في البيانات ولا في التشفير ولا في كلمة المرور.",
+  "sourceCommit": "8c8836ed0627ee1b92f89f38df00fb34eda3d950"
 }
