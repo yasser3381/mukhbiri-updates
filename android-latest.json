@@ -1,10 +1,10 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000086,
-  "versionName": "2.1.91",
-  "publishedAt": "2026-12-30T22:59:26.327Z",
+  "versionCode": 30000091,
+  "versionName": "2.1.94",
+  "publishedAt": "2026-12-31T00:07:56.934Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "3086ab58fb1759b14706ec89e3e6ee4db7e748671ca4c53ae19f7f94c658d5a7",
+  "sha256": "da282a2a4195a848aa0b716b072f27fbc3589b78ec6de0ea40984b40db5012c4",
   "releaseNotes": "تحسين سجل حركات المخزون — تصفية/بحث في سجل الحركات (نص، سبب، تاريخ). — تراجع عن آخر حركة. — ملاحظة تلقائية لبقية الأسباب (استهلاك، إتلاف، إرجاع، تسوية). — لا تغيير في البيانات ولا في التشفير ولا في كلمة المرور.",
-  "sourceCommit": "8c8836ed0627ee1b92f89f38df00fb34eda3d950"
+  "sourceCommit": "18c248a18902acffbc040f787410843b3c0e5b34"
 }
