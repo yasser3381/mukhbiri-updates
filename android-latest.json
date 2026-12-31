@@ -1,10 +1,10 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000094,
-  "versionName": "2.1.97",
-  "publishedAt": "2026-12-31T09:23:57.894Z",
+  "versionCode": 30000096,
+  "versionName": "2.1.99",
+  "publishedAt": "2026-12-31T17:47:49.409Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "e933f92e45d8da0ed0abef0e6444dac1fb2fcf874cba83322845e9898b7cfaff",
-  "releaseNotes": "إظهار Liquid Glass على Android + تقليص ملفات المكتبة — إصلاح حزمة Android: نسخ مجلد liquid-glass-ui إلى www لتظهر بطاقة Liquid Glass في لوحة «واجهة البرنامج». — تقليص المكتبة إلى الملفات المطلوبة فقط (tokens, bundle.css/js, الخطوط, الكرة الأرضية) وحذف اللقطات والمعاينات. — لا تغيير في البيانات أو التشفير أو كلمة المرور.",
-  "sourceCommit": "4a37f7e8aabac0b33184ef1a6be8e73b570f69b0"
+  "sha256": "fd60219f9c76ddc42af074070fb46b6477c698f1cb2cc66d78c6447d10c349f0",
+  "releaseNotes": "إصلاح ترتيب نص بطاقة Liquid Glass — نص وصف البطاقة صار عربياً خالصاً، فاختفت بعثرة الكلمات المختلطة بين العربية والإنجليزية. — الأزرار الزجاجية تحتفظ بتأثير الضغط والارتداد، وأيقونة داخل زر زجاجي تأخذ التأثير نفسه. — لا تغيير في البيانات أو التشفير أو كلمة المرور.",
+  "sourceCommit": "03b38ec3e02e8928df9eaea44c6cab8ade96316f"
 }
