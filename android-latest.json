@@ -1,10 +1,10 @@
 {
   "appId": "dz.mukhbiri.app",
-  "versionCode": 30000091,
-  "versionName": "2.1.94",
-  "publishedAt": "2026-12-31T00:07:56.934Z",
+  "versionCode": 30000092,
+  "versionName": "2.1.95",
+  "publishedAt": "2026-12-31T01:38:48.214Z",
   "downloadUrl": "https://github.com/yasser3381/mukhbiri-updates/releases/download/android-latest/app-release.apk",
-  "sha256": "da282a2a4195a848aa0b716b072f27fbc3589b78ec6de0ea40984b40db5012c4",
-  "releaseNotes": "تحسين سجل حركات المخزون — تصفية/بحث في سجل الحركات (نص، سبب، تاريخ). — تراجع عن آخر حركة. — ملاحظة تلقائية لبقية الأسباب (استهلاك، إتلاف، إرجاع، تسوية). — لا تغيير في البيانات ولا في التشفير ولا في كلمة المرور.",
-  "sourceCommit": "18c248a18902acffbc040f787410843b3c0e5b34"
+  "sha256": "11ba74b348396665c2437be93a2b4643faadaa580ce32c1b65ed1dd1ef6263ba",
+  "releaseNotes": "دمج مكتبة Liquid Glass UI (عرض تجريبي) — إضافة مكتبة Liquid Glass UI (Vanilla JS + CSS) في لوحة «واجهة البرنامج» (backdrop + GlassCard + LiquidToolbar + GlassButton). — تثبيت الأصول (tokens, bundle.css/js) على Windows وAndroid. — لا تغيير في البيانات أو التشفير أو كلمة المرور.",
+  "sourceCommit": "db555b5efec8ab60310747394be675b8051951ca"
 }
